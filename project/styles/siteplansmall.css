@@ -48,7 +48,7 @@ header {
 }
 
 /* Navigation menu */
-#mainNav {
+#Navigation {
     display: none;
     background-color: var(--primary-color);
     width: 100%;
@@ -57,17 +57,17 @@ header {
     left: 0;
 }
 
-#mainNav.open {
+#Navigation.open {
     display: block;
 }
 
-#mainNav ul {
+#Navigation ul {
     list-style: none;
     display: flex;
     flex-direction: column;
 }
 
-#mainNav ul li a {
+#Navigation ul li a {
     display: block;
     color: var(--text-dark);
     text-decoration: none;
@@ -78,53 +78,30 @@ header {
 /* Main style */
 h1 {
     font-family: var(--font-titles);
-    padding: 1rem 1rem;
+    padding: 1rem;
 }
 
-#allplaces div {
-    margin: 1rem 8px;
-    border: 1px solid var(--wireframe-border);
-    background-color: var(--background-color);
-    border-radius: 2px;
-    overflow: hidden;
-
-    display: grid;
-    grid-template-areas:
-        "name"
-        "photograph"
-        "description"
-        "location";
-}
-
-
-#allplaces div h2 {
-    margin: 1rem 10px;
-    grid-area: name;
-    font-family: var(--font-titles);
-}
-
-#allplaces div img {
-    width: 100%;
-    grid-area: photograph;
-}
-
-#allplaces div p {
-    margin: 1rem 10px;
-    grid-area: description;
+p {
     font-family: var(--font-text);
+    padding-left: 1rem;
 }
 
-#allplaces div address {
-    margin: 1rem 10px;
-    grid-area: location;
+/* images style */
+
+.desktop-view {
+    display: block;
+    width: 100%;
+    max-width: 700px;
 }
 
-#visit-message {
-    padding: 1rem 1rem;
-    margin: 1rem;
+.mobile-view {
+    display: block;
+
+}
+
+h2 {
     font-family: var(--font-titles);
-    font-style: italic;
-    font-weight: bold;
+    padding: 1rem;
 }
 
 /* Footer styles */

@@ -10,18 +10,18 @@
         display: none;
     }
 
-    #mainNav {
+    #Navigation {
         display: block;
         position: static;
         width: auto;
     }
 
-    #mainNav ul {
+    #Navigation ul {
         flex-direction: row;
         gap: 2.5rem;
     }
 
-    #mainNav ul li a {
+    #Navigation ul li a {
         padding: 0.5rem 0;
         font-weight: 500;
     }
