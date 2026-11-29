@@ -149,6 +149,7 @@ h1 {
     grid-area: photograph;
     height: auto;
     display: block;
+    object-fit: cover;
 
 }
 
