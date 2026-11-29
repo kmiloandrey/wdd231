@@ -35,6 +35,10 @@
         padding: 2rem;
     }
 
+    #allplants {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+    }
 
     /* Footer styles */
     footer {

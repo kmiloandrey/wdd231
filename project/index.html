@@ -8,7 +8,7 @@
     <meta name="description" content="This is a site for a Tropical Plant Greenhouse & Botanical Guide">
     <meta name="author" content="Camilo Valdivieso">
     <!-- Favicon -->
-    <link rel="icon" href="../favicon.ico">
+    <link rel="icon" type="image/jpg" href="images/favicon.jpg">
     <!-- Social Media Tags -->
     <meta property="og:title" content="Tropical Roots">
     <meta property="og:description" content="This is a site for a Tropical Plant Greenhouse & Botanical Guide">
@@ -28,10 +28,12 @@
 </head>
 
 <body>
-    <!-- Logo area -->
     <header>
-        <div class="logo"></div>
-        <p class="site-name"><strong>Tropical Roots</strong></p>
+        <!-- Logo -->
+        <div class="logo">
+            <img src="images/logo.webp" alt="Site Logo" width="60" height="60">
+            <p class="site-name"><strong>Tropical Roots</strong></p>
+        </div>
 
         <!-- Toggle Button -->
         <button id="menu-button" aria-label="Open Menu" aria-expanded="false">☰</button>
@@ -52,21 +54,22 @@
         <section class="first-panel">
             <h1>Welcome to Tropical Roots</h1>
         </section>
-    
+
         <div class="second-panel">
-    
+
             <!-- Weather  -->
             <section class="weather-info">
                 <h2>Today's Weather</h2>
                 <div class="weather-info">
-                    <p class="temp-display">The current temperature in Orlando FL is: <span id="current-temp">--</span></p>
+                    <p class="temp-display">The current temperature in Orlando FL is: <span id="current-temp">--</span>
+                    </p>
                     <figure>
                         <img id="weather-icon" src="" alt="" width="" height="" class="hidden-icon">
                         <figcaption>Loading weather...</figcaption>
                     </figure>
-                </div>    
+                </div>
             </section>
-    
+
             <!-- current event section -->
             <section class="card directory-card">
                 <h2>Seasonal spotlights plants</h2>
@@ -74,13 +77,13 @@
                     <a href="catalog.html" class="action-btn">Explore Our Catalog</a>
                 </div>
             </section>
-    
+
             <!-- spotlights -->
             <section class="card spotlights-card">
                 <h2>Spotlights</h2>
                 <div id="spotlight"></div>
             </section>
-    
+
         </div>
     </main>
     <!-- Footer -->

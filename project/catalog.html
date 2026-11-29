@@ -8,15 +8,15 @@
     <meta name="description" content="This is a site for a Tropical Plant Greenhouse & Botanical Guide">
     <meta name="author" content="Camilo Valdivieso">
     <!-- Favicon -->
-    <link rel="icon" href="../favicon.ico">
+    <link rel="icon" type="image" href="images/favicon.jpg">
     <!-- Social Media Tags -->
     <meta property="og:title" content="Tropical Roots">
     <meta property="og:description" content="This is a site for a Tropical Plant Greenhouse & Botanical Guide">
     <meta property="og:image" content="https://kmiloandrey.github.io/wdd231/project/images/logo.webp">
     <meta property="og:url" content="https://kmiloandrey.github.io/wdd231/project/index">
     <!--CSS folder-->
-    <link rel="stylesheet" href="styles/small.css">
-    <link rel="stylesheet" href="styles/large.css">
+    <link rel="stylesheet" href="styles/catalogsmall.css">
+    <link rel="stylesheet" href="styles/cataloglarge.css">
     <!--JavaScript  links-->
     <script src="scripts/catalog.js" type="module"></script>
     <!--font  links-->
@@ -28,10 +28,12 @@
 </head>
 
 <body>
-    <!-- Logo area -->
     <header>
-        <div class="logo"></div>
-        <p class="site-name"><strong>Tropical Roots</strong></p>
+        <!-- Logo -->
+        <div class="logo">
+            <img src="images/logo.webp" alt="Site Logo" width="60" height="60">
+            <p class="site-name"><strong>Tropical Roots</strong></p>
+        </div>
 
         <!-- Toggle Button -->
         <button id="menu-button" aria-label="Open Menu" aria-expanded="false">☰</button>
@@ -39,8 +41,8 @@
         <!-- Navigation -->
         <nav id="navigation">
             <ul>
-                <li><a href="index.html" class="active">Home</a></li>
-                <li><a href="catalog.html">Catalog</a></li>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="catalog.html" class="active">Catalog</a></li>
                 <li><a href="Contact.html">Contact</a></li>
             </ul>
         </nav>
@@ -49,10 +51,10 @@
 
     <!-- Page Content -->
     <main class="homepage">
-        <h1>Catalog</h1>
+        <h1><strong>Catalog</strong></h1>
 
         <!--  JavaScript Output -->
-          <div id="allplants"></div>
+        <div id="allplants"></div>
 
 
     </main>

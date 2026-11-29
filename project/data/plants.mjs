@@ -60,14 +60,14 @@ export const plants = [
         type: "Philodendron",
         cost: 22.00,
         description: "Fast-growing trailing vine with heart-shaped leaves variegated in lime green and yellow.",
-        image: "philodendron4.webp"
+        image: "philodedron4.webp"
     },
     {
         name: "Philodendron Melanochrysum",
         type: "Philodendron",
         cost: 75.00,
         description: "Climbing beauty featuring long, shimmering blackish-green velvety leaves with golden veins.",
-        image: "philodendron5.webp"
+        image: "philodedron5.webp"
     },
     {
         name: "Alocasia Frydek (Green Velvet)",
@@ -95,7 +95,7 @@ export const plants = [
         type: "Orchid",
         cost: 58.00,
         description: "Renowned for large, ruffled, intensely fragrant flowers in shades of lavender, pink, and gold.",
-        image: "orchid1.webp"
+        image: "orchid2.webp"
     },
     {
         name: "Monstera Deliciosa",
