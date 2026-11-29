@@ -1,0 +1,106 @@
+:root {
+    --primary-color: #88B030;
+    --text-light: #ffffff;
+    --text-dark: #000000;
+    --background-color: #DCEBC4;
+    --wireframe-border: #033220;
+    --font-titles: "Agrave Pro", cursive;
+    --font-text: "Comic Relief", system-ui;
+    --card-bg: #bdd0c7;
+    --border-line: #033220;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: var(--font-text);
+    background-color: var(--background-color);
+    color: var(--text-dark);
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+/* Header styles */
+
+header {
+    background-color: var(--primary-color);
+    color: var(--text-dark);
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    align-items: center;
+    padding: 1rem 1.5rem;
+    position: relative;
+    z-index: 50;
+}
+
+/* Menu */
+#menu-button {
+    background: none;
+    border: 2px solid var(--border-line);
+    color: var(--background-color);
+    font-size: 1.5rem;
+    padding: 0.25rem 0.5rem;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+/* Navigation menu */
+nav {
+    width: 100%;
+}
+
+#navigation {
+    display: none;
+    width: 100%;
+}
+
+#navigation.open {
+    display: block;
+}
+
+#navigation ul {
+    list-style: none;
+    padding: 0;
+    margin: 1rem 0 0 0;
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+#navigation a {
+    display: block;
+    color: var(--text-color);
+    text-decoration: none;
+    padding: 0.75rem 1rem;
+    border-radius: 4px;
+    font-weight: 600;
+}
+
+nav a:hover,
+nav a.active {
+    background-color: var(--background-color);
+    color: var(--text-light);
+}
+
+/* Main style */
+
+main {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 1.5rem;
+}
+
+/* Footer styles */
+footer {
+    background-color: var(--primary-color);
+    color: var(--text-dark);
+    text-align: center;
+    padding: 1.5rem 1rem;
+    margin-top: auto;
+}

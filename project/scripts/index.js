@@ -1,0 +1,56 @@
+// last modified time for footer
+document.getElementById("currentyear").innerHTML = new Date().getFullYear();
+document.getElementById("lastModified").innerHTML = `Last Modified: ${document.lastModified}`;
+
+// Mobile menu toggle
+const menuButton = document.querySelector('#menu-button');
+const navMenu = document.querySelector('#navigation');
+
+if (menuButton && navMenu) {
+    menuButton.addEventListener('click', () => {
+        navMenu.classList.toggle('open');
+        const isOpen = navMenu.classList.contains('open');
+        menuButton.textContent = isOpen ? '✕' : '☰';
+        menuButton.setAttribute('aria-label', isOpen ? 'Close menu' : 'Open Menu');
+        menuButton.setAttribute('aria-expanded', isOpen);
+    })
+}
+
+// Selection html const
+const currentTemp = document.querySelector('#current-temp');
+const weatherIcon = document.querySelector('#weather-icon');
+
+//Orlando FL coordinates and API setup
+const lat = '28.53';
+const lon = '-81.20'
+const unit = 'imperial';
+const apiKey = `3c1f4ca0ce7f6c8c4ef28090b33c211d`;
+const currentWeatherUrl = `https://api.openweathermap.org/data/2.5/weather?lat=${lat}&lon=${lon}&appid=${apiKey}&units=${unit}`;
+
+//Get today's weather
+async function getTodayWeather() {
+    try {
+        const response = await fetch(currentWeatherUrl);
+        if (response.ok) {
+            const data = await response.json();
+            showWeather(data);
+        } else {
+            throw new Error(await response.text());
+        }
+    } catch (error) {
+        console.error("Weather error:", error);
+    }
+}
+
+function showWeather(data) {
+    currentTemp.innerHTML = `${Math.round(data.main.temp)}&deg;F`;
+
+    const iconSrc = `https://openweathermap.org/img/wn/${data.weather[0].icon}@2x.png`
+    const description = data.weather[0].description;
+
+    weatherIcon.setAttribute('src', iconSrc);
+    weatherIcon.setAttribute('alt', description);
+    weatherIcon.setAttribute('hidden-icon');
+}
+
+getTodayWeather()
