@@ -130,9 +130,9 @@ h1 {
 
     display: grid;
     grid-template-areas:
-        "name"
-        "photograph"
-        "description";
+    "name"
+    "photograph"
+    "description";
 }
 
 #allplants div h2 {

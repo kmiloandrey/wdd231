@@ -1,0 +1,13 @@
+@media only screen and (min-width: 38rem) {
+
+    #allplants div {
+
+        grid-template-areas:
+            "photograph name"
+            "photograph description";
+    }
+
+    #allplants div img {
+        width: 300px;
+    }
+}
