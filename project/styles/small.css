@@ -1,5 +1,5 @@
 :root {
-    --primary-color: #88B030;
+    --primary-color: #2D4A22;
     --text-light: #ffffff;
     --text-dark: #000000;
     --background-color: #DCEBC4;
@@ -27,7 +27,7 @@ body {
 
 header {
     background-color: var(--primary-color);
-    color: var(--text-dark);
+    color: var(--text-light);
     display: flex;
     justify-content: space-between;
     flex-wrap: wrap;
@@ -40,12 +40,14 @@ header {
 #menu-button {
     background: none;
     border: 2px solid var(--border-line);
-    color: var(--background-color);
+    color: var(--text-light);
     font-size: 1.5rem;
     padding: 0.25rem 0.5rem;
     border-radius: 4px;
     cursor: pointer;
 }
+
+
 /* logo */
 
 .logo {
@@ -94,7 +96,7 @@ nav {
 
 #navigation a {
     display: block;
-    color: var(--text-color);
+    color: var(--text-light);
     text-decoration: none;
     padding: 0.75rem 1rem;
     border-radius: 4px;
@@ -104,7 +106,7 @@ nav {
 nav a:hover,
 nav a.active {
     background-color: var(--background-color);
-    color: var(--text-light);
+    color: var(--text-dark);
 }
 
 /* Main style */
@@ -160,8 +162,10 @@ main {
     color: var(--text-dark)
 }
 
+.hidden-icon {
+    display: none;
+}
 
-/* second panel */
 
 .second-panel {
     display: grid;
@@ -179,8 +183,17 @@ main {
 /* Footer styles */
 footer {
     background-color: var(--primary-color);
-    color: var(--text-dark);
+    color: var(--text-light);
     text-align: center;
     padding: 1.5rem 1rem;
     margin-top: auto;
+}
+
+footer a {
+    color: var(--background-color);
+    text-decoration: underline;
+}
+
+footer a:hover {
+    color: var(--text-light);
 }

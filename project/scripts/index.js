@@ -19,6 +19,7 @@ if (menuButton && navMenu) {
 // Selection html const
 const currentTemp = document.querySelector('#current-temp');
 const weatherIcon = document.querySelector('#weather-icon');
+const captionDesc = document.querySelector('figcaption');
 
 //Orlando FL coordinates and API setup
 const lat = '28.53';
@@ -50,7 +51,42 @@ function showWeather(data) {
 
     weatherIcon.setAttribute('src', iconSrc);
     weatherIcon.setAttribute('alt', description);
-    weatherIcon.setAttribute('hidden-icon');
+    weatherIcon.classList.remove('hidden-icon');
+
+    captionDesc.textContent = description;
 }
 
+//Spotlight
+import { plants } from '../data/plants.mjs';
+
+const spotlightInformation = document.querySelector('#spotlight');
+
+function showSpotlight(plants) {
+    const randomIndex = Math.floor(Math.random() * plants.length);
+    const plant = plants[randomIndex];
+
+    spotlightInformation.innerHTML = '';
+
+    const card = document.createElement('section');
+    const name = document.createElement('h3');
+    const type = document.createElement('p');
+    const image = document.createElement('img');
+
+    card.classList.add('spot');
+
+    name.textContent = plant.name;
+    type.innerHTML = `<strong>Type:</strong> ${plant.type}`;
+
+    image.src = `images/${plant.image}`;
+    image.alt = `${plant.name}`;
+    image.loading = 'lazy';
+
+    card.appendChild(name);
+    card.appendChild(type);
+    card.appendChild(image);
+
+    spotlightInformation.appendChild(card);
+}
+
+showSpotlight(plants);
 getTodayWeather()
