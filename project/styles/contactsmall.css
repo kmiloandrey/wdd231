@@ -1,13 +1,11 @@
 :root {
-    --primary-color: #88B030;
+    --primary-color: #2D4A22;
     --text-light: #ffffff;
     --text-dark: #000000;
     --background-color: #DCEBC4;
     --wireframe-border: #033220;
     --font-titles: "Agrave Pro", cursive;
     --font-text: "Comic Relief", system-ui;
-    --card-bg: #bdd0c7;
-    --border-line: #033220;
 }
 
 * {
@@ -26,63 +24,108 @@ body {
 }
 
 /* Header styles */
+
 header {
     background-color: var(--primary-color);
-    color: var(--text-dark);
+    color: var(--text-light);
     display: flex;
     justify-content: space-between;
+    flex-wrap: wrap;
     align-items: center;
     padding: 1rem 1.5rem;
     position: relative;
-    z-index: 50;
 }
 
-/* Menu Toggle */
-.menu-toggle {
-    display: block;
+/* Menu */
+#menu-button {
     background: none;
-    border: none;
-    color: var(--text-dark);
-    font-size: 1.75rem;
+    border: 2px solid var(--border-line);
+    color: var(--text-light);
+    font-size: 1.5rem;
+    padding: 0.25rem 0.5rem;
+    border-radius: 4px;
     cursor: pointer;
 }
 
-/* Navigation menu */
-#Navigation {
-    display: none;
-    background-color: var(--primary-color);
-    width: 100%;
-    position: absolute;
-    top: 100%;
-    left: 0;
+/* logo */
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
 }
 
-#Navigation.open {
+.site-name {
+    font-size: 1.1rem;
+    font-weight: 600;
+}
+
+.logo img {
+    width: 60px;
+    height: 60px;
+    border-radius: 6px;
+}
+
+.site-name {
+    display: none;
+}
+
+/* Navigation menu */
+nav {
+    width: 100%;
+}
+
+#navigation {
+    display: none;
+    width: 100%;
+}
+
+#navigation.open {
     display: block;
 }
 
-#Navigation ul {
+#navigation ul {
     list-style: none;
+    padding: 0;
+    margin: 1rem 0 0 0;
     display: flex;
     flex-direction: column;
+    gap: 0.5rem;
 }
 
-#Navigation ul li a {
+#navigation a {
     display: block;
-    color: var(--text-dark);
+    color: var(--text-light);
     text-decoration: none;
-    padding: 1.1rem 1.5rem;
-    font-size: 1.1rem;
+    padding: 0.75rem 1rem;
+    border-radius: 4px;
+    font-weight: 600;
+}
+
+#navigation a:hover,
+#navigation a.active {
+    background-color: var(--background-color);
+    color: var(--text-dark);
 }
 
 /* Main style */
 
 
+
 /* Footer styles */
 footer {
     background-color: var(--primary-color);
-    color: var(--text-dark);
+    color: var(--text-light);
     text-align: center;
     padding: 1.5rem 1rem;
     margin-top: auto;
+}
+
+footer a {
+    color: var(--background-color);
+    text-decoration: underline;
+}
+
+footer a:hover {
+    color: var(--text-light);
 }
