@@ -149,7 +149,6 @@ h1 {
 #allplants div p {
     margin: 1rem 10px;
     grid-area: description;
-    font-family: var(--font-text);
 }
 
 /* Footer styles */
