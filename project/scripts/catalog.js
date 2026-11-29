@@ -29,6 +29,8 @@ function displayItems(plants) {
         const thephoto = document.createElement('img')
         thephoto.src = `images/${x.image}`
         thephoto.alt = x.name
+        thephoto.width = 300
+        thephoto.height = 300
 
         thecard.appendChild(thephoto)
 
