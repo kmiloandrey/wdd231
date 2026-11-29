@@ -137,12 +137,12 @@ h1 {
     margin: 1rem 10px;
     grid-area: name;
     font-family: var(--font-titles);
+    padding: 1rem;
 }
 
 #allplants div img {
     width: 100%;
     grid-area: photograph;
-    border-radius: 6px;
     height: auto;
     display: block;
 
@@ -151,6 +151,7 @@ h1 {
 #allplants div p {
     margin: 1rem 10px;
     grid-area: description;
+    padding: 1rem;
 }
 
 /* Footer styles */
