@@ -119,6 +119,10 @@ h1 {
     padding: 1rem 1rem;
 }
 
+#allplants {
+    min-height: 800px;
+}
+
 #allplants div {
     margin: 1rem 8px;
     border: 1px solid var(--wireframe-border);
