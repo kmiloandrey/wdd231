@@ -6,8 +6,6 @@
     --wireframe-border: #033220;
     --font-titles: "Agrave Pro", cursive;
     --font-text: "Comic Relief", system-ui;
-    --card-bg: #bdd0c7;
-    --border-line: #033220;
 }
 
 * {
@@ -55,6 +53,11 @@ header {
     height: 60px;
     border-radius: 6px;
 }
+
+.site-name {
+    display: none;
+}
+
 /* Menu */
 #menu-button {
     background: none;

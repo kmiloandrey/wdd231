@@ -6,6 +6,12 @@
         padding: 1rem 2rem;
     }
 
+    .site-name {
+        display: block;
+        font-family: var(--font-titles);
+        font-size: 1.5rem;
+    }
+
     #menu-button {
         display: none;
     }

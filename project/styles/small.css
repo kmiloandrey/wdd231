@@ -6,8 +6,6 @@
     --wireframe-border: #033220;
     --font-titles: "Agrave Pro", cursive;
     --font-text: "Comic Relief", system-ui;
-    --card-bg: #bdd0c7;
-    --border-line: #033220;
 }
 
 * {
@@ -36,7 +34,6 @@ header {
     align-items: center;
     padding: 1rem 1.5rem;
     position: relative;
-    z-index: 50;
 }
 
 /* Menu */
@@ -48,6 +45,28 @@ header {
     padding: 0.25rem 0.5rem;
     border-radius: 4px;
     cursor: pointer;
+}
+/* logo */
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+}
+
+.site-name {
+    font-size: 1.1rem;
+    font-weight: 600;
+}
+
+.logo img {
+    width: 60px;
+    height: 60px;
+    border-radius: 6px;
+}
+
+.site-name {
+    display: none;
 }
 
 /* Navigation menu */
@@ -91,11 +110,72 @@ nav a.active {
 /* Main style */
 
 main {
-    max-width: 1200px;
-    margin: 0 auto;
-    padding: 1.5rem;
+    max-width: 1600px;
+    margin: 1;
+    padding: 2rem;
 }
 
+.first-panel {
+    position: relative;
+    width: 100%;
+    overflow: hidden;
+    border-radius: 6px;
+}
+
+.first-panel img {
+    display: block;
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+}
+
+.first-content {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.first-content h1,
+.first-content p {
+    color: var(--text-light);
+}
+
+.cta-button {
+    display: inline-block;
+    background-color: var(--primary-color);
+    color: var(--text-light);
+    text-decoration: none;
+    padding: 0.75rem 1.5rem;
+    border-radius: 5px;
+    font-weight: 600;
+    margin-top: 1rem;
+}
+
+.cta-button:hover {
+    background-color: var(--background-color);
+    color: var(--text-dark)
+}
+
+
+/* second panel */
+
+.second-panel {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 20px;
+    padding: 20px;
+}
+
+.second-panel section {
+    background-color: #ffffff;
+    border: 1px solid var(--wireframe-border);
+    border-radius: 6px;
+    padding: 20px;
+}
 /* Footer styles */
 footer {
     background-color: var(--primary-color);

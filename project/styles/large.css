@@ -6,6 +6,12 @@
         padding: 1rem 2rem;
     }
 
+    .site-name {
+        display: block;
+        font-family: var(--font-titles);
+        font-size: 1.5rem;
+    }
+
     #menu-button {
         display: none;
     }
@@ -35,6 +41,11 @@
         padding: 2rem;
     }
 
+    .second-panel {
+        grid-template-columns: 1fr 1fr;
+        max-width: 1200px;
+        margin: 0 auto;
+    }
 
     /* Footer styles */
     footer {
