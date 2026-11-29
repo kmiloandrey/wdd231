@@ -39,7 +39,7 @@ header {
 /* Menu */
 #menu-button {
     background: none;
-    border: 2px solid var(--border-line);
+    border: 2px solid var(--wireframe-border);
     color: var(--text-light);
     font-size: 1.5rem;
     padding: 0.25rem 0.5rem;
