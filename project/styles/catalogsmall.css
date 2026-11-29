@@ -128,9 +128,9 @@ h1 {
 
     display: grid;
     grid-template-areas:
-    "name"
-    "photograph"
-    "description";
+        "name"
+        "photograph"
+        "description";
 }
 
 #allplants div h2 {
@@ -143,6 +143,8 @@ h1 {
     width: 100%;
     grid-area: photograph;
     border-radius: 6px;
+    height: auto;
+    display: block;
 
 }
 

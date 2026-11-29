@@ -23,12 +23,13 @@ console.log(plants)
 const showHere = document.querySelector("#allplants")
 
 function displayItems(plants) {
-    plants.forEach(x => {
+    plants.forEach((x) => {
         const thecard = document.createElement('div')
 
         const thephoto = document.createElement('img')
         thephoto.src = `images/${x.image}`
         thephoto.alt = x.name
+
         thecard.appendChild(thephoto)
 
         const thetitle = document.createElement('h2')
