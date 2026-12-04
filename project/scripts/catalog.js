@@ -31,6 +31,7 @@ function displayItems(plants) {
         thephoto.alt = x.name
         thephoto.width = 300
         thephoto.height = 300
+        thephoto.loading = 'lazy'
 
         thecard.appendChild(thephoto)
 

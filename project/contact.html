@@ -11,14 +11,15 @@
     <link rel="icon" type="image/jpg" href="images/favicon.jpg">
     <!-- Social Media Tags -->
     <meta property="og:title" content="Contact Site Tropical Roots">
-    <meta property="og:description" content="This is the contact site for a Tropical Plant Greenhouse & Botanical Guide">
+    <meta property="og:description"
+        content="This is the contact site for a Tropical Plant Greenhouse & Botanical Guide">
     <meta property="og:image" content="https://kmiloandrey.github.io/wdd231/project/images/logo.webp">
     <meta property="og:url" content="https://kmiloandrey.github.io/wdd231/project/index">
     <!--CSS folder-->
     <link rel="stylesheet" href="styles/contactsmall.css">
     <link rel="stylesheet" href="styles/contactlarge.css">
     <!--JavaScript  links-->
-    <script src="scripts/index.js" type="module"></script>
+    <script src="scripts/contact.js" type="module"></script>
     <!--font  links-->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -41,15 +42,95 @@
         <!-- Navigation -->
         <nav id="navigation">
             <ul>
-                <li><a href="index.html" class="active">Home</a></li>
+                <li><a href="index.html">Home</a></li>
                 <li><a href="catalog.html">Catalog</a></li>
-                <li><a href="contact.html">Contact</a></li>
+                <li><a href="contact.html" class="active">Contact</a></li>
             </ul>
         </nav>
 
     </header>
 
     <main>
+        <h1>Contact Us</h1>
+        <p>Have questions about our tropical plants? Fill out the form below and we'll get back to you soon!!</p>
+        <div class="contact-grid">
+
+            <section class="form-section">
+                <h2>Send an Inquiry</h2>
+                <form action="thankyou.html" method="get" class="contact-form">
+                    <label for="fname"><strong>First Name *</strong> <span class="required"></span></label>
+                    <input type="text" id="fname" name="fname" required autocomplete="given-name">
+
+                    <label for="lname"><strong>Last Name *</strong> <span class="required"></span></label>
+                    <input type="text" id="lname" name="lname" required autocomplete="family-name">
+
+                    <label for="email"><strong>Email *</strong> <span class="required"></span></label>
+                    <input type="email" id="email" name="email" placeholder="example@email.com" required
+                        autocomplete="email">
+
+                    <fieldset>
+                        <legend><strong>Which plants are you interested in?</strong></legend>
+                        <label class="checkbox-label"><input type="checkbox" name="plant" value="Anthurium">
+                            Anthurium</label>
+                        <label class="checkbox-label"><input type="checkbox" name="plant" value="Philodendron">
+                            Philodendron</label>
+                        <label class="checkbox-label"><input type="checkbox" name="plant" value="Orchid"> Orchid</label>
+                        <label class="checkbox-label"><input type="checkbox" name="plant" value="Alocasia">
+                            Alocasia</label>
+                        <label class="checkbox-label"><input type="checkbox" name="plant" value="Fern"> Fern</label>
+                    </fieldset>
+
+                    <label for="comments"><strong>Comments or Questions</strong></label>
+                    <textarea id="comments" name="comments" rows="5"
+                        placeholder="Tell us what you're looking for..."></textarea>
+
+                    <button type="submit" class="submit-btn">Send Inquiry</button>
+                </form>
+            </section>
+
+            <section class="plant-types-section">
+                <h2>Explore Our Plant Types</h2>
+                <p>Click on a plant category below to read a brief description:</p>
+
+                <div class="plant-cards">
+                    <div class="plant-type">
+                        <h3>Anthurium</h3>
+                        <button type="button" class="modal-button" data-plant="Anthurium">Learn More</button>
+                    </div>
+
+                    <div class="plant-type">
+                        <h3>Philodendron</h3>
+                        <button type="button" class="modal-button" data-plant="Philodendron">Learn More</button>
+                    </div>
+
+                    <div class="plant-type">
+                        <h3>Orchid</h3>
+                        <button type="button" class="modal-button" data-plant="Orchid">Learn More</button>
+                    </div>
+
+                    <div class="plant-type">
+                        <h3>Alocasia</h3>
+                        <button type="button" class="modal-button" data-plant="Alocasia">Learn More</button>
+                    </div>
+
+                    <div class="plant-type">
+                        <h3>Fern</h3>
+                        <button type="button" class="modal-button" data-plant="Fern">Learn More</button>
+                    </div>
+                </div>
+
+                <dialog id="plant-modal">
+                    <div class="modal-info">
+                        <div class="modal-header">
+                            <h2 id="modal-title">Plant Name</h2>
+                            <button type="button" id="close-modal" aria-label="Close modal">✕</button>
+                        </div>
+                        <p id="modal-description">Plant description</p>
+                    </div>
+                </dialog>
+            </section>
+        </div>
+
     </main>
 
     <!-- Footer -->

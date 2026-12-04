@@ -6,6 +6,8 @@
     --wireframe-border: #033220;
     --font-titles: "Agrave Pro", cursive;
     --font-text: "Comic Relief", system-ui;
+    --card-surface: #F2F8E9;
+    --input-surface: #F9FCF5;
 }
 
 * {
@@ -24,7 +26,6 @@ body {
 }
 
 /* Header styles */
-
 header {
     background-color: var(--primary-color);
     color: var(--text-light);
@@ -47,8 +48,7 @@ header {
     cursor: pointer;
 }
 
-/* logo */
-
+/* Logo */
 .logo {
     display: flex;
     align-items: center;
@@ -57,7 +57,6 @@ header {
 
 .site-name {
     font-size: 1.1rem;
-    font-weight: 600;
     display: none;
 }
 
@@ -106,8 +105,217 @@ nav {
 }
 
 /* Main style */
+main {
+    max-width: 1100px;
+    width: 100%;
+    margin: 0 auto;
+    padding: 1.5rem;
+}
 
+main h1 {
+    font-family: var(--font-titles);
+    margin-bottom: 0.5rem;
+}
 
+main h2 {
+    font-family: var(--font-titles);
+    margin-bottom: 0.75rem;
+}
+
+main>p {
+    margin-bottom: 1.5rem;
+}
+
+.contact-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 2rem;
+    align-items: start;
+}
+
+/* Form */
+.contact-form {
+    background-color: var(--card-surface);
+    border: 1px solid var(--wireframe-border);
+    border-radius: 6px;
+    padding: 1.5rem;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.contact-form input[type="text"],
+.contact-form input[type="email"],
+.contact-form textarea {
+    width: 100%;
+    padding: 0.65rem;
+    background-color: var(--input-surface);
+    border: 1px solid var(--wireframe-border);
+    border-radius: 6px;
+    font-family: var(--font-text);
+    font-size: 1rem;
+}
+
+.contact-form fieldset {
+    background-color: var(--input-surface);
+    border: 1px solid var(--wireframe-border);
+    border-radius: 6px;
+    padding: 1rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+.contact-form legend {
+    padding: 0 0.5rem;
+}
+
+.contact-form .checkbox-label {
+    flex-direction: row;
+    align-items: center;
+    gap: 0.6rem;
+    cursor: pointer;
+}
+
+.submit-btn {
+    background-color: var(--primary-color);
+    color: var(--text-light);
+    font-family: var(--font-text);
+    font-size: 1.1rem;
+    padding: 0.85rem;
+    border: 1px solid var(--primary-color);
+    border-radius: 6px;
+    cursor: pointer;
+    margin-top: 0.5rem;
+}
+
+.submit-btn:hover {
+    background-color: var(--background-color);
+    color: var(--text-dark);
+    border: 1px solid var(--wireframe-border);
+}
+
+/* Plant Section */
+.plant-types-section {
+    background-color: var(--card-surface);
+    border: 1px solid var(--wireframe-border);
+    border-radius: 6px;
+    padding: 1.5rem;
+}
+
+.plant-types-section>p {
+    margin-bottom: 1rem;
+}
+
+.plant-cards {
+    display: flex;
+    flex-direction: column;
+    gap: 0.85rem;
+}
+
+@keyframes cardEntrance {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.plant-type {
+    background-color: var(--background-color);
+    border: 1px solid var(--wireframe-border);
+    border-radius: 6px;
+    padding: 1rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1rem;
+
+    opacity: 0;
+    animation: cardEntrance 1s ease-out forwards;    
+    transition: transform 1s ease, box-shadow 1s ease;
+}
+
+.plant-type h3 {
+    font-family: var(--font-titles);
+    font-size: 1.2rem;
+}
+
+.modal-button {
+    background-color: var(--primary-color);
+    color: var(--text-light);
+    font-family: var(--font-text);
+    font-size: 1rem;
+    padding: 0.5rem 1rem;
+    border: 1px solid var(--primary-color);
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.modal-button:hover {
+    background-color: var(--card-surface);
+    color: var(--text-dark);
+    border: 1px solid var(--wireframe-border);
+}
+
+dialog#plant-modal {
+    margin: auto;
+    width: 90%;
+    max-width: 450px;
+    border: 2px solid var(--wireframe-border);
+    border-radius: 6px;
+    background-color: var(--card-surface);
+    color: var(--text-dark);
+}
+
+.modal-info {
+    padding: 1.5rem;
+}
+
+.modal-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid var(--wireframe-border);
+    padding-bottom: 0.75rem;
+    margin-bottom: 1rem;
+}
+
+.modal-header h2 {
+    margin-bottom: 0;
+}
+
+#close-modal {
+    background: none;
+    border: 1px solid var(--wireframe-border);
+    color: var(--text-dark);
+    font-size: 1.1rem;
+    font-weight: bold;
+    padding: 0.2rem 0.55rem;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+#close-modal:hover {
+    background-color: var(--primary-color);
+    color: var(--text-light);
+}
+
+#modal-description {
+    line-height: 1.5;
+    margin-bottom: 0;
+}
+
+/* Thank you return button */
+.return-button {
+    text-align: center;
+    text-decoration: none;
+    display: block;
+}
 
 /* Footer styles */
 footer {

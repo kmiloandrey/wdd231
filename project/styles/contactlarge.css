@@ -40,6 +40,11 @@
         padding: 2rem;
     }
 
+    .contact-grid {
+        grid-template-columns: 1.2fr 1fr;
+        gap: 2.5rem;
+    }
+
     /* Footer styles */
     footer {
         display: grid;
