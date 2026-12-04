@@ -1,0 +1,74 @@
+[
+    {
+        "name": "Anthurium Magnificum",
+        "type": "Anthurium",
+        "cost": 70.00,
+        "image": "cominganthurium1.webp"
+    },
+    {
+        "name": "Anthurium Regale",
+        "type": "Anthurium",
+        "cost": 145.00,
+        "image": "cominganthurium2.webp"
+    },
+    {
+        "name": "Philodendron Verrucosum",
+        "type": "Philodendron",
+        "cost": 85.00,
+        "image": "comingphilodendron1.webp"
+    },
+    {
+        "name": "Philodendron White Wizard",
+        "type": "Philodendron",
+        "cost": 60.00,
+        "image": "comingphilodendron2.webp"
+    },
+    {
+        "name": "Alocasia Black Velvet",
+        "type": "Alocasia",
+        "cost": 38.00,
+        "image": "comingalocasia1.webp"
+    },
+    {
+        "name": "Alocasia Zebrina",
+        "type": "Alocasia",
+        "cost": 48.00,
+        "image": "comingalocasia2.webp"
+    },
+    {
+        "name": "Vanda Orchid",
+        "type": "Orchid",
+        "cost": 72.00,
+        "image": "comingorchid1.webp"
+    },
+    {
+        "name": "Oncidium (Dancing Lady Orchid)",
+        "type": "Orchid",
+        "cost": 42.00,
+        "image": "comingorchid2.webp"
+    },
+    {
+        "name": "Monstera Adansonii",
+        "type": "Monstera",
+        "cost": 26.00,
+        "image": "comingmonstera1.webp"
+    },
+    {
+        "name": "Monstera Dubia",
+        "type": "Monstera",
+        "cost": 55.00,
+        "image": "comingmonstera2.webp"
+    },
+    {
+        "name": "Maidenhair Fern (Adiantum)",
+        "type": "Fern",
+        "cost": 25.00,
+        "image": "comingfern1.webp"
+    },
+    {
+        "name": "Bird's Nest Fern (Asplenium nidus)",
+        "type": "Fern",
+        "cost": 32.00,
+        "image": "comingfern2.webp"
+    }
+]
