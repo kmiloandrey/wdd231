@@ -12,6 +12,12 @@
         "image": "cominganthurium2.webp"
     },
     {
+        "name": "Anthurium Forgetii",
+        "type": "Anthurium",
+        "cost": 65.00,
+        "image": "cominganthurium3.webp"
+    },
+    {
         "name": "Philodendron Verrucosum",
         "type": "Philodendron",
         "cost": 85.00,
@@ -22,6 +28,12 @@
         "type": "Philodendron",
         "cost": 60.00,
         "image": "comingphilodendron2.webp"
+    },
+    {
+        "name": "Philodendron Spiritus Sancti",
+        "type": "Philodendron",
+        "cost": 180.00,
+        "image": "comingphilodendron3.webp"
     },
     {
         "name": "Alocasia Black Velvet",
@@ -58,6 +70,12 @@
         "type": "Monstera",
         "cost": 55.00,
         "image": "comingmonstera2.webp"
+    },
+    {
+        "name": "Monstera Esqueleto",
+        "type": "Monstera",
+        "cost": 110.00,
+        "image": "comingmonstera3.webp"
     },
     {
         "name": "Maidenhair Fern (Adiantum)",
